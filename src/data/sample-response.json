@@ -1,0 +1,1239 @@
+{
+    "message": "Web quotes successfully extracted from document",
+    "data": {
+        "quotes": [
+            {
+                "quote_id": "Quote 1",
+                "quote_date": "2025-06-06",
+                "total_net_rate_per_person": 8062,
+                "total_net_rate_per_group": 16124,
+                "currency": "USD",
+                "payment_details": {
+                    "deposit_to_confirm": 1612,
+                    "balance_due": {
+                        "amount": 14512,
+                        "due_date": "2025-09-01"
+                    }
+                },
+                "line_items": [
+                    {
+                        "date_or_range": "UNKNOWN",
+                        "service_type": "other",
+                        "description": "01 Double room 02 pax",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per group",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-20",
+                        "service_type": "transport",
+                        "description": "Transfer from Quito Airport to the Hotel With English speaking assistant.",
+                        "net_price_per_unit": 63,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-10-20",
+                        "service_type": "accommodation",
+                        "description": "Hotel Patio Andaluz * Standard Room - Breakfast",
+                        "net_price_per_unit": 77,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-21",
+                        "service_type": "excursion",
+                        "description": "Half-day Quito Bites & Delights",
+                        "net_price_per_unit": 131,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-21",
+                        "service_type": "accommodation",
+                        "description": "Hotel Patio Andaluz * Standard Room - Breakfast",
+                        "net_price_per_unit": 77,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-22 - 2025-10-24",
+                        "service_type": "other",
+                        "description": "Program Cloud Forest with Bellavista (private services by Tropic)",
+                        "net_price_per_unit": 898,
+                        "price_unit_description": "lump sum program cost",
+                        "notes": "private services by Tropic"
+                    },
+                    {
+                        "date_or_range": "2025-10-22",
+                        "service_type": "excursion",
+                        "description": "Full day cloudforest",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-22",
+                        "service_type": "accommodation",
+                        "description": "Bellavista Cloud Forest * Superior room - Full board",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-23",
+                        "service_type": "excursion",
+                        "description": "Exc cock of the rock",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-23",
+                        "service_type": "accommodation",
+                        "description": "Bellavista Cloud Forest * Superior room - Full board",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-24 - 2025-10-26",
+                        "service_type": "other",
+                        "description": "Program Otavalo with Hacienda Cusin",
+                        "net_price_per_unit": 950,
+                        "price_unit_description": "lump sum program cost",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-24",
+                        "service_type": "transport",
+                        "description": "Transport from Cloud Forest to Otavalo, and visit the Otavalo market",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-24",
+                        "service_type": "accommodation",
+                        "description": "Hacienda Cusin * Standard Room - Breakfast & Dinner",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-25",
+                        "service_type": "excursion",
+                        "description": "Cuicocha & Cotacahi - Lunch",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-25",
+                        "service_type": "accommodation",
+                        "description": "Hacienda Cusin * Standard Room - Breakfast & Dinner",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-26 - 2025-10-28",
+                        "service_type": "other",
+                        "description": "Avenue of the Volcanoes program",
+                        "net_price_per_unit": 1495,
+                        "price_unit_description": "lump sum program cost",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-26",
+                        "service_type": "transport",
+                        "description": "Transport Otavalo - Cotopaxi and visit the Cotopaxi National park - Lunch",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-26",
+                        "service_type": "accommodation",
+                        "description": "Chilcabamba Lodge * Comfort Room - Mountain View - Breakfast & Dinner",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-27",
+                        "service_type": "excursion",
+                        "description": "Exc Quilotoa & Tigua - Box lunch",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-27",
+                        "service_type": "accommodation",
+                        "description": "Hostería La Andaluza * Standard room - Breakfast & Dinner",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-28",
+                        "service_type": "excursion",
+                        "description": "Excursion Pistishi & Tambo Coyoctor Complex - lunch",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": "* Ingapirca is closed on Mondays and Tuesdays"
+                    },
+                    {
+                        "date_or_range": "2025-10-28",
+                        "service_type": "accommodation",
+                        "description": "Hotel Santa Lucia * Standard Room - Breakfast",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-29",
+                        "service_type": "activity",
+                        "description": "Walking tour in Cuenca",
+                        "net_price_per_unit": 48,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-29",
+                        "service_type": "accommodation",
+                        "description": "Hotel Santa Lucia * Standard Room - Breakfast",
+                        "net_price_per_unit": 74,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-30",
+                        "service_type": "excursion",
+                        "description": "Full Day - The Craftsman Trail - Lunch",
+                        "net_price_per_unit": 228,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-30",
+                        "service_type": "flight",
+                        "description": "Flight Cuenca - Quito * Economy class - ow subject to change",
+                        "net_price_per_unit": 173,
+                        "price_unit_description": "per person",
+                        "notes": "Economy class - ow subject to change"
+                    },
+                    {
+                        "date_or_range": "2025-10-30",
+                        "service_type": "transport",
+                        "description": "Transfer from Quito Airport to the Hotel With English speaking assistant.",
+                        "net_price_per_unit": 63,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-10-30",
+                        "service_type": "accommodation",
+                        "description": "Hacienda La Jimenita * Imperial Room - Breakfast",
+                        "net_price_per_unit": 83,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-31",
+                        "service_type": "transport",
+                        "description": "Transfer from Hotel to Quito Airport With English speaking assistant.",
+                        "net_price_per_unit": 63,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-10-31",
+                        "service_type": "fee",
+                        "description": "Transit Control Card",
+                        "net_price_per_unit": 20,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-31",
+                        "service_type": "fee",
+                        "description": "Galapagos entrance fee",
+                        "net_price_per_unit": 200,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-31",
+                        "service_type": "flight",
+                        "description": "Flight Quito - Baltra * Economy class - ow subject to change",
+                        "net_price_per_unit": 295,
+                        "price_unit_description": "per person",
+                        "notes": "Economy class - ow subject to change"
+                    },
+                    {
+                        "date_or_range": "2025-10-31",
+                        "service_type": "transport",
+                        "description": "Arrival transfer (includes Lobito bus) & Visit to Santa Cruz Highlands",
+                        "net_price_per_unit": 241,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-31",
+                        "service_type": "accommodation",
+                        "description": "Hotel Ikala Galapagos * Suite Room - Breakfast",
+                        "net_price_per_unit": 120,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-01",
+                        "service_type": "excursion",
+                        "description": "Navigable Tour to a neighbor Island (includes lunch on board) * subject to change",
+                        "net_price_per_unit": 496,
+                        "price_unit_description": "per person",
+                        "notes": "subject to change"
+                    },
+                    {
+                        "date_or_range": "2025-11-01",
+                        "service_type": "accommodation",
+                        "description": "Hotel Ikala Galapagos * Suite Room - Breakfast",
+                        "net_price_per_unit": 120,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-02",
+                        "service_type": "activity",
+                        "description": "Kayak Tortuga Bay & Charles Darwin Station - Lunch",
+                        "net_price_per_unit": 311,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-02",
+                        "service_type": "accommodation",
+                        "description": "Hotel Ikala Galapagos * Suite Room - Breakfast",
+                        "net_price_per_unit": 120,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-03",
+                        "service_type": "transport",
+                        "description": "Transfer Santa Cruz (dock / hotels) With English speaking assistant.",
+                        "net_price_per_unit": 49,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-11-03",
+                        "service_type": "transport",
+                        "description": "Public Speedboat Santa Cruz - Isabela",
+                        "net_price_per_unit": 47,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-03",
+                        "service_type": "transport",
+                        "description": "Transfer in Isabela dock to Hotel (assis) With English speaking assistant.",
+                        "net_price_per_unit": 66,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-11-03",
+                        "service_type": "excursion",
+                        "description": "Excursion to Tintoreras & Hike to the Wall of tears - Lunch",
+                        "net_price_per_unit": 350,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-03",
+                        "service_type": "accommodation",
+                        "description": "Hotel Isamar * Ocean View Room - Breakfast",
+                        "net_price_per_unit": 117,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-04",
+                        "service_type": "excursion",
+                        "description": "Excursion to Sierra Negra and Volcan Chico - Lunch",
+                        "net_price_per_unit": 266,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-04",
+                        "service_type": "accommodation",
+                        "description": "Hotel Isamar * Ocean View Room - Breakfast",
+                        "net_price_per_unit": 117,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-05",
+                        "service_type": "transport",
+                        "description": "Transfer Hotel - Dock (Isabela Island) With English speaking assistant.",
+                        "net_price_per_unit": 66,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-11-05",
+                        "service_type": "transport",
+                        "description": "Public Speedboat Isabela Island - Santa Cruz Island",
+                        "net_price_per_unit": 47,
+                        "price_unit_description": "per person",
+                        "notes": "* Supplement for inter-island flight: $178 net per person"
+                    },
+                    {
+                        "date_or_range": "2025-11-05",
+                        "service_type": "transport",
+                        "description": "Transfer Puerto Ayora - Baltra Airport With English speaking assistant.",
+                        "net_price_per_unit": 87,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-11-05",
+                        "service_type": "flight",
+                        "description": "Flight Baltra - Quito * Economy class - ow subject to change",
+                        "net_price_per_unit": 295,
+                        "price_unit_description": "per person",
+                        "notes": "Economy class - ow subject to change"
+                    },
+                    {
+                        "date_or_range": "2025-11-05",
+                        "service_type": "transport",
+                        "description": "Transfer from Quito Airport to the Hotel With English speaking assistant.",
+                        "net_price_per_unit": 63,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-11-05",
+                        "service_type": "accommodation",
+                        "description": "Hacienda La Jimenita * Imperial Room - Breakfast",
+                        "net_price_per_unit": 83,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-06",
+                        "service_type": "transport",
+                        "description": "Transfer from Hotel to Quito Airport With English speaking assistant.",
+                        "net_price_per_unit": 63,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    }
+                ]
+            },
+            {
+                "quote_id": "Quote 2",
+                "quote_date": "2025-06-06",
+                "total_net_rate_per_person": 8306,
+                "total_net_rate_per_group": 16612,
+                "currency": "USD",
+                "payment_details": {
+                    "deposit_to_confirm": 1661,
+                    "balance_due": {
+                        "amount": 14951,
+                        "due_date": "2025-09-01"
+                    }
+                },
+                "line_items": [
+                    {
+                        "date_or_range": "UNKNOWN",
+                        "service_type": "other",
+                        "description": "01 Double room 02 pax",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per group",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-20",
+                        "service_type": "transport",
+                        "description": "Transfer from Quito Airport to the Hotel With English speaking assistant.",
+                        "net_price_per_unit": 63,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-10-20",
+                        "service_type": "accommodation",
+                        "description": "Hotel Patio Andaluz * Standard Room - Breakfast",
+                        "net_price_per_unit": 77,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-21",
+                        "service_type": "excursion",
+                        "description": "Half-day Quito Bites & Delights",
+                        "net_price_per_unit": 131,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-21",
+                        "service_type": "accommodation",
+                        "description": "Hotel Patio Andaluz * Standard Room - Breakfast",
+                        "net_price_per_unit": 77,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-22 - 2025-10-24",
+                        "service_type": "other",
+                        "description": "Program Cloud Forest with Bellavista (private services by Tropic)",
+                        "net_price_per_unit": 898,
+                        "price_unit_description": "lump sum program cost",
+                        "notes": "private services by Tropic"
+                    },
+                    {
+                        "date_or_range": "2025-10-22",
+                        "service_type": "excursion",
+                        "description": "Full day cloudforest",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-22",
+                        "service_type": "accommodation",
+                        "description": "Bellavista Cloud Forest * Superior room - Full board",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-23",
+                        "service_type": "excursion",
+                        "description": "Exc cock of the rock",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-23",
+                        "service_type": "accommodation",
+                        "description": "Bellavista Cloud Forest * Superior room - Full board",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-24 - 2025-10-26",
+                        "service_type": "other",
+                        "description": "Program Otavalo with Hacienda Cusin",
+                        "net_price_per_unit": 950,
+                        "price_unit_description": "lump sum program cost",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-24",
+                        "service_type": "transport",
+                        "description": "Transport from Cloud Forest to Otavalo, and visit the Otavalo market",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-24",
+                        "service_type": "accommodation",
+                        "description": "Hacienda Cusin * Standard Room - Breakfast & Dinner",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-25",
+                        "service_type": "excursion",
+                        "description": "Cuicocha & Cotacahi - Lunch",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-25",
+                        "service_type": "accommodation",
+                        "description": "Hacienda Cusin * Standard Room - Breakfast & Dinner",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-26 - 2025-10-28",
+                        "service_type": "other",
+                        "description": "Avenue of the Volcanoes program",
+                        "net_price_per_unit": 1586,
+                        "price_unit_description": "lump sum program cost",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-26",
+                        "service_type": "transport",
+                        "description": "Transport Otavalo - Cotopaxi and visit the Cotopaxi National park - Lunch",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-26",
+                        "service_type": "accommodation",
+                        "description": "Chilcabamba Lodge * Comfort Room - Mountain View - Breakfast & Dinner",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-27",
+                        "service_type": "excursion",
+                        "description": "Exc Quilotoa & Tigua - Box lunch",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-27",
+                        "service_type": "accommodation",
+                        "description": "Hotel Chimborazo Lodge * Plus room - Breakfast & Dinner",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-28",
+                        "service_type": "excursion",
+                        "description": "Excursion Chimborazo reserve - lunch",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": "* Ingapirca is closed on Mondays and Tuesdays"
+                    },
+                    {
+                        "date_or_range": "2025-10-28",
+                        "service_type": "accommodation",
+                        "description": "Hotel Santa Lucia * Standard Room - Breakfast",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-29",
+                        "service_type": "excursion",
+                        "description": "Full day Ingapirca & Walking tour in Cuenca",
+                        "net_price_per_unit": 201,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-29",
+                        "service_type": "accommodation",
+                        "description": "Hotel Santa Lucia * Standard Room - Breakfast",
+                        "net_price_per_unit": 74,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-30",
+                        "service_type": "excursion",
+                        "description": "Full Day - The Craftsman Trail - Lunch",
+                        "net_price_per_unit": 228,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-30",
+                        "service_type": "flight",
+                        "description": "Flight Cuenca - Quito * Economy class - ow subject to change",
+                        "net_price_per_unit": 173,
+                        "price_unit_description": "per person",
+                        "notes": "Economy class - ow subject to change"
+                    },
+                    {
+                        "date_or_range": "2025-10-30",
+                        "service_type": "transport",
+                        "description": "Transfer from Quito Airport to the Hotel With English speaking assistant.",
+                        "net_price_per_unit": 63,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-10-30",
+                        "service_type": "accommodation",
+                        "description": "Hacienda La Jimenita * Imperial Room - Breakfast",
+                        "net_price_per_unit": 83,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-31",
+                        "service_type": "transport",
+                        "description": "Transfer from Hotel to Quito Airport With English speaking assistant.",
+                        "net_price_per_unit": 63,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-10-31",
+                        "service_type": "fee",
+                        "description": "Transit Control Card",
+                        "net_price_per_unit": 20,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-31",
+                        "service_type": "fee",
+                        "description": "Galapagos entrance fee",
+                        "net_price_per_unit": 200,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-31",
+                        "service_type": "flight",
+                        "description": "Flight Quito - Baltra * Economy class - ow subject to change",
+                        "net_price_per_unit": 295,
+                        "price_unit_description": "per person",
+                        "notes": "Economy class - ow subject to change"
+                    },
+                    {
+                        "date_or_range": "2025-10-31",
+                        "service_type": "transport",
+                        "description": "Arrival transfer (includes Lobito bus) & Visit to Santa Cruz Highlands",
+                        "net_price_per_unit": 241,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-31",
+                        "service_type": "accommodation",
+                        "description": "Hotel Ikala Galapagos * Suite Room - Breakfast",
+                        "net_price_per_unit": 120,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-01",
+                        "service_type": "excursion",
+                        "description": "Navigable Tour to a neighbor Island (includes lunch on board) * subject to change",
+                        "net_price_per_unit": 496,
+                        "price_unit_description": "per person",
+                        "notes": "subject to change"
+                    },
+                    {
+                        "date_or_range": "2025-11-01",
+                        "service_type": "accommodation",
+                        "description": "Hotel Ikala Galapagos * Suite Room - Breakfast",
+                        "net_price_per_unit": 120,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-02",
+                        "service_type": "activity",
+                        "description": "Kayak Tortuga Bay & Charles Darwin Station - Lunch",
+                        "net_price_per_unit": 311,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-02",
+                        "service_type": "accommodation",
+                        "description": "Hotel Ikala Galapagos * Suite Room - Breakfast",
+                        "net_price_per_unit": 120,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-03",
+                        "service_type": "transport",
+                        "description": "Transfer Santa Cruz (dock / hotels) With English speaking assistant.",
+                        "net_price_per_unit": 49,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-11-03",
+                        "service_type": "transport",
+                        "description": "Public Speedboat Santa Cruz - Isabela",
+                        "net_price_per_unit": 47,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-03",
+                        "service_type": "transport",
+                        "description": "Transfer in Isabela dock to Hotel (assis) With English speaking assistant.",
+                        "net_price_per_unit": 66,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-11-03",
+                        "service_type": "excursion",
+                        "description": "Excursion to Tintoreras & Hike to the Wall of tears - Lunch",
+                        "net_price_per_unit": 350,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-03",
+                        "service_type": "accommodation",
+                        "description": "Hotel Isamar * Ocean View Room - Breakfast",
+                        "net_price_per_unit": 117,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-04",
+                        "service_type": "excursion",
+                        "description": "Excursion to Sierra Negra and Volcan Chico - Lunch",
+                        "net_price_per_unit": 266,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-04",
+                        "service_type": "accommodation",
+                        "description": "Hotel Isamar * Ocean View Room - Breakfast",
+                        "net_price_per_unit": 117,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-05",
+                        "service_type": "transport",
+                        "description": "Transfer Hotel - Dock (Isabela Island) With English speaking assistant.",
+                        "net_price_per_unit": 66,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-11-05",
+                        "service_type": "transport",
+                        "description": "Public Speedboat Isabela Island - Santa Cruz Island",
+                        "net_price_per_unit": 47,
+                        "price_unit_description": "per person",
+                        "notes": "* Supplement for inter-island flight: $178 net per person"
+                    },
+                    {
+                        "date_or_range": "2025-11-05",
+                        "service_type": "transport",
+                        "description": "Transfer Puerto Ayora - Baltra Airport With English speaking assistant.",
+                        "net_price_per_unit": 87,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-11-05",
+                        "service_type": "flight",
+                        "description": "Flight Baltra - Quito * Economy class - ow subject to change",
+                        "net_price_per_unit": 295,
+                        "price_unit_description": "per person",
+                        "notes": "Economy class - ow subject to change"
+                    },
+                    {
+                        "date_or_range": "2025-11-05",
+                        "service_type": "transport",
+                        "description": "Transfer from Quito Airport to the Hotel With English speaking assistant.",
+                        "net_price_per_unit": 63,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-11-05",
+                        "service_type": "accommodation",
+                        "description": "Hacienda La Jimenita * Imperial Room - Breakfast",
+                        "net_price_per_unit": 83,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-06",
+                        "service_type": "transport",
+                        "description": "Transfer from Hotel to Quito Airport With English speaking assistant.",
+                        "net_price_per_unit": 63,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    }
+                ]
+            },
+            {
+                "quote_id": "Quote 3",
+                "quote_date": "2025-06-12",
+                "total_net_rate_per_person": 5797,
+                "total_net_rate_per_group": 11594,
+                "currency": "USD",
+                "payment_details": {
+                    "deposit_to_confirm": 1159,
+                    "balance_due": {
+                        "amount": 10435,
+                        "due_date": "2025-09-01"
+                    }
+                },
+                "line_items": [
+                    {
+                        "date_or_range": "UNKNOWN",
+                        "service_type": "other",
+                        "description": "01 Double room",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per group",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-20",
+                        "service_type": "transport",
+                        "description": "Private|Transfer from Quito Airport to the Hotel With English speaking assistant.",
+                        "net_price_per_unit": 63,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-10-20",
+                        "service_type": "accommodation",
+                        "description": "Hotel Patio Andaluz * Standard Room - Breakfast",
+                        "net_price_per_unit": 77,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-21",
+                        "service_type": "excursion",
+                        "description": "Opt. 1: Private|Half-day Quito Bites & Delights",
+                        "net_price_per_unit": 131,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-21",
+                        "service_type": "excursion",
+                        "description": "Opt. 2: Private|Full-day Quito Hands on Experience - Lunch",
+                        "net_price_per_unit": 274,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-21",
+                        "service_type": "accommodation",
+                        "description": "Hotel Patio Andaluz * Standard Room - Breakfast",
+                        "net_price_per_unit": 77,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-22",
+                        "service_type": "excursion",
+                        "description": "Private|Full-day Otavalo Indian Hues - Lunch",
+                        "net_price_per_unit": 212,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-22",
+                        "service_type": "accommodation",
+                        "description": "Hotel Patio Andaluz * Standard Room - Breakfast",
+                        "net_price_per_unit": 77,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-23",
+                        "service_type": "transport",
+                        "description": "Private|Transfer from Hotel to Quito Airport With English speaking assistant.",
+                        "net_price_per_unit": 63,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-10-23",
+                        "service_type": "fee",
+                        "description": "Transit Control Card",
+                        "net_price_per_unit": 20,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-23",
+                        "service_type": "fee",
+                        "description": "Galapagos entrance fee",
+                        "net_price_per_unit": 200,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-23",
+                        "service_type": "flight",
+                        "description": "Flight Quito - Baltra * Economy class - ow subject to change",
+                        "net_price_per_unit": 314,
+                        "price_unit_description": "per person",
+                        "notes": "Economy class - ow subject to change"
+                    },
+                    {
+                        "date_or_range": "2025-10-23",
+                        "service_type": "transport",
+                        "description": "Private| Arrival transfer (includes Lobito bus - shared) & Visit to Santa Cruz Highlands - Lunch",
+                        "net_price_per_unit": 241,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-23",
+                        "service_type": "accommodation",
+                        "description": "Hotel Ikala Galapagos * Suite Room - Breakfast",
+                        "net_price_per_unit": 120,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-24",
+                        "service_type": "excursion",
+                        "description": "Shared|Daily Tour from Santa Cruz (includes lunch on board) * subject to change",
+                        "net_price_per_unit": 456,
+                        "price_unit_description": "per person",
+                        "notes": "subject to change"
+                    },
+                    {
+                        "date_or_range": "2025-10-24",
+                        "service_type": "accommodation",
+                        "description": "Hotel Ikala Galapagos * Suite Room - Breakfast",
+                        "net_price_per_unit": 120,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-25",
+                        "service_type": "transport",
+                        "description": "Private|Transfer hotel - dock Puerto Ayora with English speaking assistant.",
+                        "net_price_per_unit": 49,
+                        "price_unit_description": "per person",
+                        "notes": "with English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-10-25",
+                        "service_type": "transport",
+                        "description": "Public Speedboat Santa Cruz - San Cristóbal",
+                        "net_price_per_unit": 47,
+                        "price_unit_description": "per person",
+                        "notes": "* They will have different guides in each island"
+                    },
+                    {
+                        "date_or_range": "2025-10-25",
+                        "service_type": "transport",
+                        "description": "Private|Transfer Dock to Hotel San Cristobal with English speaking assistant.",
+                        "net_price_per_unit": 58,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-10-25",
+                        "service_type": "accommodation",
+                        "description": "Hotel Galapagos Sunset * Ocean View Room TWIN room - Breakfast",
+                        "net_price_per_unit": 133,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-26",
+                        "service_type": "excursion",
+                        "description": "Shared|Daily Tour to Kicker Rock lunch on board",
+                        "net_price_per_unit": 250,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-26",
+                        "service_type": "accommodation",
+                        "description": "Hotel Galapagos Sunset * Ocean View Room TWIN room - Breakfast",
+                        "net_price_per_unit": 133,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-27",
+                        "service_type": "transport",
+                        "description": "Private|Transfer Hotel (Puerto Baquerizo) - San Cristobal Airport with English speaking assistant.",
+                        "net_price_per_unit": 58,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-10-27",
+                        "service_type": "flight",
+                        "description": "Flight San Cristobal - Quito * Economy class - ow subject to change",
+                        "net_price_per_unit": 314,
+                        "price_unit_description": "per person",
+                        "notes": "Economy class - ow subject to change"
+                    },
+                    {
+                        "date_or_range": "2025-10-27",
+                        "service_type": "transport",
+                        "description": "Private|Transfer from Quito Airport to the Hotel With English speaking assistant.",
+                        "net_price_per_unit": 63,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-10-27",
+                        "service_type": "accommodation",
+                        "description": "Hacienda La Jimenita * Imperial Room - Breakfast",
+                        "net_price_per_unit": 83,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-28 - 2025-10-31",
+                        "service_type": "other",
+                        "description": "Avenue of the Volcanoes program",
+                        "net_price_per_unit": 1788,
+                        "price_unit_description": "lump sum program cost",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-28",
+                        "service_type": "excursion",
+                        "description": "Private|Exc Cotopaxi National Park",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-28",
+                        "service_type": "accommodation",
+                        "description": "Samari Spa * Standard room - Breakfast",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-29",
+                        "service_type": "excursion",
+                        "description": "Private|Full day Baños - Lunch",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-29",
+                        "service_type": "accommodation",
+                        "description": "Samari Spa * Standard room - Breakfast",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-30",
+                        "service_type": "transport",
+                        "description": "Private|Transport Baños - Riobamba - Excursion Chimborazo Land of Llamas - Lunch",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-30",
+                        "service_type": "accommodation",
+                        "description": "Hostería Abraspungo * Standard Room - Breakfast",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-31",
+                        "service_type": "transport",
+                        "description": "Private|Transport Riobamba - Cuenca - Excursion Ingapirca - Lunch",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-10-31",
+                        "service_type": "accommodation",
+                        "description": "Hotel Cruz del Vado by Arthotel * Deluxe Room - Breakfast",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-01",
+                        "service_type": "activity",
+                        "description": "Private| Half Day City Tour in Cuenca",
+                        "net_price_per_unit": 100,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-01",
+                        "service_type": "accommodation",
+                        "description": "Hotel Cruz del Vado by Arthotel * Deluxe Room - Breakfast",
+                        "net_price_per_unit": 89,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-02",
+                        "service_type": "other",
+                        "description": "Free day",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-02",
+                        "service_type": "accommodation",
+                        "description": "Hotel Cruz del Vado by Arthotel * Deluxe Room - Breakfast",
+                        "net_price_per_unit": 89,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-03",
+                        "service_type": "transport",
+                        "description": "Private|Transfer Hotel - Cuenca Airport with English guide assistance",
+                        "net_price_per_unit": 53,
+                        "price_unit_description": "per person",
+                        "notes": "With English guide assistance"
+                    },
+                    {
+                        "date_or_range": "2025-11-03",
+                        "service_type": "flight",
+                        "description": "Flight Cuenca - Quito * Economy class - ow subject to change",
+                        "net_price_per_unit": 173,
+                        "price_unit_description": "per person",
+                        "notes": "Economy class - ow subject to change"
+                    },
+                    {
+                        "date_or_range": "2025-11-03",
+                        "service_type": "transport",
+                        "description": "Private|Transfer from Quito Airport to the Hotel With English speaking assistant.",
+                        "net_price_per_unit": 63,
+                        "price_unit_description": "per person",
+                        "notes": "With English speaking assistant."
+                    },
+                    {
+                        "date_or_range": "2025-11-03",
+                        "service_type": "accommodation",
+                        "description": "Hacienda La Jimenita * Imperial Room - Breakfast",
+                        "net_price_per_unit": 83,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    },
+                    {
+                        "date_or_range": "2025-11-03 - 2025-11-06",
+                        "service_type": "other",
+                        "description": "Services on their own",
+                        "net_price_per_unit": 0,
+                        "price_unit_description": "per person",
+                        "notes": ""
+                    }
+                ]
+            }
+        ]
+    }
+}
